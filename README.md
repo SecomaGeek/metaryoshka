@@ -93,3 +93,4 @@
 ## 関連項目
 
 - [落花生不使用スニッカーズ構想](peanut-free-snickers.md)
+- [AIエージェント組織における官僚制への収斂と構造的機能不全（未検証の研究仮説）](bureaucratic-convergence.md)
